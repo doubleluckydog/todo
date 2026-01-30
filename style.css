@@ -1,0 +1,8 @@
+body{font-family:system-ui, -apple-system, 'Helvetica Neue', Arial; background:#f6f7fb; color:#111}
+.app{max-width:520px;margin:48px auto;padding:20px;background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(16,24,40,0.08)}
+h1{margin:0 0 12px;font-size:20px}
+.new input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+ul{list-style:none;padding:0;margin:16px 0}
+li{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-bottom:1px solid #f0f2f5}
+button.del{background:#ff6b6b;border:none;color:#fff;padding:6px 10px;border-radius:6px}
+.hint{color:#6b7280;font-size:13px}
